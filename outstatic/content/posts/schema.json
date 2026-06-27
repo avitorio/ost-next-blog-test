@@ -1,9 +1,6 @@
 {
   "title": "posts",
   "type": "object",
-  "settings": {
-    "fieldsOnlyMode": false
-  },
   "properties": {
     "excerpt": {
       "title": "Excerpt",
@@ -18,6 +15,13 @@
       "required": false,
       "fieldType": "Image",
       "dataType": "image"
+    },
+    "date": {
+      "title": "Date",
+      "description": "",
+      "required": false,
+      "fieldType": "Date",
+      "dataType": "date"
     }
   }
 }
