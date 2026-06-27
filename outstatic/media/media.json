@@ -1,0 +1,78 @@
+{
+  "commit": "",
+  "generated": "2026-06-27T00:00:00.000Z",
+  "media": [
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1",
+        "path": "public/assets/blog/authors/jj.jpeg"
+      },
+      "alt": "",
+      "filename": "jj.jpeg",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "source": "assets",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "2",
+        "path": "public/assets/blog/authors/joe.jpeg"
+      },
+      "alt": "",
+      "filename": "joe.jpeg",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "source": "assets",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "3",
+        "path": "public/assets/blog/authors/tim.jpeg"
+      },
+      "alt": "",
+      "filename": "tim.jpeg",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "source": "assets",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "4",
+        "path": "public/assets/blog/dynamic-routing/cover.jpg"
+      },
+      "alt": "",
+      "filename": "cover.jpg",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "source": "assets",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "5",
+        "path": "public/assets/blog/hello-world/cover.jpg"
+      },
+      "alt": "",
+      "filename": "cover.jpg",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "source": "assets",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "6",
+        "path": "public/assets/blog/preview/cover.jpg"
+      },
+      "alt": "",
+      "filename": "cover.jpg",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "source": "assets",
+      "type": "image"
+    }
+  ]
+}

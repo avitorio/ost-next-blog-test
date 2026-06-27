@@ -1,0 +1,14 @@
+{
+  "mdExtension": "md",
+  "media": [
+    {
+      "categories": ["image"],
+      "input": "public/assets",
+      "label": "Assets",
+      "name": "assets",
+      "output": "/assets"
+    }
+  ],
+  "publicMediaPath": "assets/",
+  "repoMediaPath": "public/assets/"
+}

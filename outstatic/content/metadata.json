@@ -1,0 +1,72 @@
+{
+  "commit": "",
+  "generated": "2026-06-27T00:00:00.000Z",
+  "metadata": [
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "1",
+        "path": "_posts/dynamic-routing.md"
+      },
+      "collection": "posts",
+      "title": "Dynamic Routing and Static Generation",
+      "slug": "dynamic-routing",
+      "status": "published",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "date": "2020-03-16T05:35:07.322Z",
+      "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Praesent elementum facilisis leo vel fringilla est ullamcorper eget. At imperdiet dui accumsan sit amet nulla facilities morbi tempus.",
+      "coverImage": "/assets/blog/dynamic-routing/cover.jpg",
+      "author": {
+        "name": "JJ Kasper",
+        "picture": "/assets/blog/authors/jj.jpeg"
+      },
+      "ogImage": {
+        "url": "/assets/blog/dynamic-routing/cover.jpg"
+      }
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "2",
+        "path": "_posts/hello-world.md"
+      },
+      "collection": "posts",
+      "title": "Learn How to Pre-render Pages Using Static Generation with Next.js",
+      "slug": "hello-world",
+      "status": "published",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "date": "2020-03-16T05:35:07.322Z",
+      "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Praesent elementum facilisis leo vel fringilla est ullamcorper eget. At imperdiet dui accumsan sit amet nulla facilities morbi tempus.",
+      "coverImage": "/assets/blog/hello-world/cover.jpg",
+      "author": {
+        "name": "Tim Neutkens",
+        "picture": "/assets/blog/authors/tim.jpeg"
+      },
+      "ogImage": {
+        "url": "/assets/blog/hello-world/cover.jpg"
+      }
+    },
+    {
+      "__outstatic": {
+        "commit": "",
+        "hash": "3",
+        "path": "_posts/preview.md"
+      },
+      "collection": "posts",
+      "title": "Preview Mode for Static Generation",
+      "slug": "preview",
+      "status": "published",
+      "publishedAt": "2020-03-16T05:35:07.322Z",
+      "date": "2020-03-16T05:35:07.322Z",
+      "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Praesent elementum facilisis leo vel fringilla est ullamcorper eget. At imperdiet dui accumsan sit amet nulla facilities morbi tempus.",
+      "coverImage": "/assets/blog/preview/cover.jpg",
+      "author": {
+        "name": "Joe Haddad",
+        "picture": "/assets/blog/authors/joe.jpeg"
+      },
+      "ogImage": {
+        "url": "/assets/blog/preview/cover.jpg"
+      }
+    }
+  ]
+}
